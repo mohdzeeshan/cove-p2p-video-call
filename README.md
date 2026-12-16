@@ -20,7 +20,7 @@ The whole call is implemented natively in Kotlin: signaling server and client, N
 > **Pending deliverables (placeholders, to be filled before submission)**
 >
 > - Screen recording of a two-device call: `TODO: add link`
-> - Test APK: build with `./gradlew assembleRelease` in `android/`; for phones use `android/app/build/outputs/apk/release/app-arm64-v8a-release.apk` (30 MB), for x86_64 emulators `app-universal-release.apk` (signed with the debug keystore, for testing only). `TODO: add the distribution location if the APK is shared outside the repository`
+> - Test APK: build with `./gradlew assembleRelease` in `android/`; for phones use `android/app/build/outputs/apk/release/app-arm64-v8a-release.apk` (30 MB), for x86_64 emulators `app-universal-release.apk` (signed with the debug keystore, for testing only). Download: [Cove v1.0.0 release](https://github.com/mohdzeeshan/cove-p2p-video-call/releases/tag/v1.0.0).
 
 ## Requirements coverage
 
