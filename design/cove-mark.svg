@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Cove mark: an open ring (the local network / the room) with a warm dot inside (the person on the other end). Transparent background. -->
+  <path d="M718.8 338.4 A270 270 0 1 0 718.8 685.6" fill="none" stroke="#F4EAD5" stroke-width="110" stroke-linecap="round"/>
+  <circle cx="580" cy="512" r="72" fill="#FFB454"/>
+</svg>

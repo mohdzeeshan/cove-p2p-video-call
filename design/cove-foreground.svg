@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Adaptive-icon foreground: same mark scaled 0.88 about the centre so it sits inside the 66/108 safe zone. Background layer is the gradient in cove-icon.svg (or flat #0E4249). -->
+  <g transform="translate(512 512) scale(0.88) translate(-512 -512)">
+    <path d="M718.8 338.4 A270 270 0 1 0 718.8 685.6" fill="none" stroke="#F4EAD5" stroke-width="110" stroke-linecap="round"/>
+    <circle cx="580" cy="512" r="72" fill="#FFB454"/>
+  </g>
+</svg>

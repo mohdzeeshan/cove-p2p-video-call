@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Full-bleed launcher icon (legacy PNG mipmaps, store listing). Launchers apply their own mask. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14636A"/>
+      <stop offset="1" stop-color="#082A31"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <path d="M718.8 338.4 A270 270 0 1 0 718.8 685.6" fill="none" stroke="#F4EAD5" stroke-width="110" stroke-linecap="round"/>
+  <circle cx="580" cy="512" r="72" fill="#FFB454"/>
+</svg>

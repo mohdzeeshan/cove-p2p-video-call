@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Cove</string>
+    <string name="call_notification_channel">Room and call status</string>
+    <string name="incoming_call_channel">Incoming calls</string>
+    <string name="incoming_call_text">Incoming video call</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="notification_action_leave">Leave</string>
+    <string name="notification_action_end_call">End call</string>
+    <string name="pip_action_mute">Mute</string>
+    <string name="pip_action_unmute">Unmute</string>
+</resources>
