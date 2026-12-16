@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <!-- Debug builds only: drives the CoveCall engine from adb for emulator testing
+             (usage in CallDebugReceiver.kt). -->
+        <receiver
+            android:name="com.localcall.call.debug.CallDebugReceiver"
+            android:exported="true"
+            tools:ignore="ExportedReceiver" />
+    </application>
+</manifest>
